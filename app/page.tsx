@@ -180,10 +180,10 @@ export default function EllanSpecialDay() {
               My Love ❤️
             </h3>
             <p className="text-neutral-700 text-sm md:text-base leading-relaxed">
-              Even with you working so far away from our country right now, you
-              are the closest thing to my heart. The distance is tough, but what
-              we have is so much stronger. I love you deeply, I miss you, and I
-              am incredibly proud of everything you are doing out there.
+              Even with you so far away from me right now, you are the closest
+              thing to my heart. The distance is tough, but what we have is so
+              much stronger. I love you deeply, I miss you, and I am incredibly
+              proud of you everyday.
             </p>
           </div>
         </div>
